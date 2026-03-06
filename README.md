@@ -1,5 +1,4 @@
 # DESAFIO-QA-BEEDOO-2026
-# Beedoo QA Challenge
 
 ## Objetivo da aplicação
 
@@ -82,3 +81,22 @@ Este repositório contém:
 - **test-cases**: cenários e casos de teste executados
 - **bug-reports**: documentação dos bugs encontrados
 - **evidencias**: capturas de tela dos testes realizados
+
+  ---
+
+## Casos de Teste
+
+Os cenários e casos de teste foram documentados em uma planilha do Google Sheets.
+
+A planilha contém os testes relacionados ao fluxo principal da aplicação, cenários negativos, validações de campos e comportamentos inesperados.
+
+Link da planilha:
+https://docs.google.com/spreadsheets/d/1XdMHD848v_PLOeBg1UGVhOSWLwHyFBHjMXVEaoMVzC8/edit?usp=sharing
+
+---
+
+## Sistema testado
+
+Aplicação utilizada para execução dos testes:
+
+https://creative-sherbet-a51eac.netlify.app/
